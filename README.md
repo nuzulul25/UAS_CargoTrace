@@ -227,16 +227,19 @@ Access restrictions are implemented on the server side through authentication an
 CargoTrace provides a login system to ensure that only authenticated users can access protected application features.
 
 The authentication system supports different user roles and protects application routes.
+<img width="379" height="420" alt="Cuplikan layar 2026-11-30 142046" src="https://github.com/user-attachments/assets/3638ec70-af01-4aa1-a0e9-a9c9af352aa7" />
 
 ### 7.2 Dashboard
 
 The dashboard provides an overview of shipment activities and important information from the system.
 
 It helps administrators and operators monitor shipment data from one page.
+<img width="941" height="442" alt="Cuplikan layar 2026-11-30 141436" src="https://github.com/user-attachments/assets/8d40e2a8-8e80-4c37-89a2-962fcb6326f1" />
 
 ### 7.3 Shipment Management
 
 This module is used to manage shipment information, including:
+<img width="947" height="372" alt="Cuplikan layar 2026-11-30 141453" src="https://github.com/user-attachments/assets/b479c914-d633-43ac-a1cd-a6ec94997a40" />
 
 - Shipment number.
 - Customer information.
@@ -254,6 +257,7 @@ This module is used to manage shipment information, including:
 The tracking module records shipment progress through tracking events.
 
 Each tracking event contains information such as:
+<img width="944" height="442" alt="Cuplikan layar 2026-11-30 142451" src="https://github.com/user-attachments/assets/b26750ac-5f95-4a25-9760-4b7257c1b381" />
 
 - Shipment status.
 - Event timestamp.
@@ -434,7 +438,8 @@ The ERD illustrates the relationships between the main tables in the CargoTrace 
 Add the final ERD image to the repository and update the image path below.
 
 ```markdown
-![CargoTrace ERD](docs/images/cargotrace-erd.png)
+![CargoTrace ERD]<img width="2599" height="2168" alt="Untitled" src="https://github.com/user-attachments/assets/7058a0ea-f366-4c9e-a897-2e12226a7239" />
+
 ```
 
 ## 10. Application Architecture
