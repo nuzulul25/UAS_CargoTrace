@@ -439,8 +439,10 @@ Add the final ERD image to the repository and update the image path below.
 
 ```markdown
 ![CargoTrace ERD]
+<img width="2599" height="2168" alt="Untitled" src="https://github.com/user-attachments/assets/b6bd4ea5-2507-49cc-ab2f-75bb7412a284" />
 
-<img width="2599" height="2168" alt="Untitled" src="https://github.com/user-attachments/assets/ebac0974-9c7b-449d-a9b2-c7d1b3c40c7f" />
+
+
 
 ```
 
