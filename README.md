@@ -438,9 +438,7 @@ The ERD illustrates the relationships between the main tables in the CargoTrace 
 Add the final ERD image to the repository and update the image path below.
 
 ```markdown
-![CargoTrace ERD]
-<img width="2599" height="2168" alt="Untitled" src="https://github.com/user-attachments/assets/b6bd4ea5-2507-49cc-ab2f-75bb7412a284" />
-
+![CargoTrace ERD] <img width="2599" height="2168" alt="Untitled" src="https://github.com/user-attachments/assets/587dc3fe-8199-4a7c-ae4f-eb0d1b5e9f2d" />
 
 
 
